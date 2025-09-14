@@ -1,0 +1,19 @@
+.ft{
+  margin-top: 24px;
+  border-top: 1px solid var(--bd);
+  background: var(--card);
+}
+.ft__inner{
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+.ft__project{ font-weight: 700; color: var(--text); }
+.ft__years{ padding: 2px 8px; border: 1px solid var(--bd); border-radius: 999px; }
+.ft__by strong{ color: var(--text); font-weight: 700; }

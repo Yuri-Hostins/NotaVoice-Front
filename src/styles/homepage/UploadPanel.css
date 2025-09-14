@@ -1,0 +1,179 @@
+.up-card {
+    background: var(--card);
+    border: 1px solid var(--bd);
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.up-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.up-sub {
+    color: var(--muted);
+    margin-top: -6px;
+}
+
+.up-cta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.up-drop {
+    border: 2px dashed var(--bd);
+    border-radius: 14px;
+    padding: 28px;
+    text-align: center;
+    color: var(--muted);
+    margin: 14px 0;
+    transition: all .15s ease;
+}
+
+.up-drop.drag {
+    border-color: var(--accent);
+    color: var(--text);
+    background: color-mix(in oklab, var(--accent) 10%, transparent);
+}
+
+.up-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.up-btn {
+    border: 1px solid var(--bd);
+    background: var(--card);
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.up-btn:hover {
+    border-color: var(--accent);
+}
+
+.up-btn-primary {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+.up-btn-primary:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.up-btn-ghost {
+    background: transparent;
+}
+
+.up-hidden {
+    display: none;
+}
+
+/* lista de pré-envio */
+.up-list-wrap {
+    margin-top: 12px;
+}
+
+.up-empty {
+    color: var(--muted);
+}
+
+.up-list-meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.up-tag-err {
+    margin-left: 8px;
+    padding: 2px 8px;
+    border: 1px solid var(--err);
+    color: var(--err);
+    border-radius: 999px;
+    font-size: .85rem;
+}
+
+.up-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.up-li {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    padding: 8px 10px;
+    background: var(--card);
+}
+
+.up-li.is-invalid {
+    border-color: color-mix(in oklab, var(--err) 40%, var(--bd));
+}
+
+.up-li-main {
+    min-width: 0;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.up-li-name {
+    max-width: 52vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.up-li-size {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.up-li-side {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.up-li-issue {
+    color: var(--err);
+    font-size: .9rem;
+}
+
+.up-li-remove {
+    border: 1px solid var(--bd);
+    background: transparent;
+    color: var(--text);
+    padding: 6px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.up-li-remove:hover {
+    border-color: var(--err);
+    color: var(--err);
+}
+
+@media (max-width: 720px) {
+    .up-li-name {
+        max-width: 60vw;
+    }
+}

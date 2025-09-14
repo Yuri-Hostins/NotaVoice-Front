@@ -1,0 +1,62 @@
+@import url("./homepage/ResultsList.css");
+@import url("./homepage/TopBar.css");
+@import url("./homepage/UploadPanel.css");
+
+.hp-root {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;      
+  display: flex;
+  flex-direction: column;
+}
+
+.hp-main {
+ flex: 1;
+  max-width: 1120px;
+  margin: calc(64px + 8px) auto 40px;
+  padding: 0 16px;
+}
+
+/* footer cola no fim da coluna */
+.ft{
+  margin-top: auto;  
+}
+
+.hp-footer {
+  text-align: center;
+  padding: 20px 0 32px;
+  color: var(--muted);
+}
+
+.hp-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 960px) {
+  .hp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hp-card {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.hp-results h2 {
+  margin-top: 0;
+}
+
+.hp-log {
+  background: transparent;
+  border: 1px dashed var(--bd);
+  border-radius: 10px;
+  padding: 12px;
+  max-height: 220px;
+  overflow: auto;
+}
